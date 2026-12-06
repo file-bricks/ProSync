@@ -595,8 +595,8 @@ ProSync es mantenido por **file-bricks** bajo la iniciativa de software libre **
 | **[UniversalDocsGrabber](https://github.com/doc-bricks/UniversalDocsGrabber)** | `doc-bricks` | Captura universal de documentos, OCR y visor PWA higienizado | Procesamiento de documentos |
 | **[MediaBrain](https://github.com/doc-bricks/MediaBrain)** | `doc-bricks` | Catalogación inteligente de archivos multimedia e indexación | Gestión de medios |
 | **[CleanMarkdown](https://github.com/doc-bricks/CleanMarkdown)** | `doc-bricks` | Sanitización de Markdown, validación de enlaces y tipografía | Higiene de documentación |
-| **[ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp)** | `ellmos-ai` | Servidor MCP local con 47 herramientas para archivos y diagnóstico | Herramientas para agentes IA |
-| **[lock-master](https://github.com/ellmos-ai/lock-master)** | `ellmos-ai` | Coordinación distribuida de bloqueos de archivos entre agentes | Concurrencia entre agentes |
+| **[ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp)** | `ellmos-ai` | Servidor MCP local con 47 herramientas para archivos y diagnóstico | Herramientas para agentes IA |
+| **[lock-master](https://github.com/open201miles/lock-master)** | `ellmos-ai` | Coordinación distribuida de bloqueos de archivos entre agentes | Concurrencia entre agentes |
 | **[WikiStub-Seed](https://github.com/dev-bricks/WikiStub-Seed)** | `dev-bricks` | Generador automatizado de documentación y stubs multilingües | Herramientas de desarrollo |
 | **[open-bricks](https://github.com/open-bricks)** | `open-bricks` | Organización matriz para utilidades de software con foco en privacidad | Ecosistema de código abierto |
 

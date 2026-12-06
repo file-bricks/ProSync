@@ -617,7 +617,7 @@ ProSync wird von **file-bricks** im Rahmen der **open-bricks** Initiative gepfle
 | **[UniversalDocsGrabber](https://github.com/doc-bricks/UniversalDocsGrabber)** | `doc-bricks` | Dokumentenerfassung, OCR und redigierter Reader | Dokumentenverarbeitung |
 | **[MediaBrain](https://github.com/doc-bricks/MediaBrain)** | `doc-bricks` | Medienkatalogisierung und Asset-Indexierung | Medienverwaltung |
 | **[CleanMarkdown](https://github.com/doc-bricks/CleanMarkdown)** | `doc-bricks` | Markdown-Bereinigung, Link-Prüfung und Linter | Text-Hygiene |
-| **[ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp)** | `ellmos-ai` | Lokaler 47-Tool MCP-Server für Dateioperationen | Agenten-Werkzeuge |
-| **[lock-master](https://github.com/ellmos-ai/lock-master)** | `ellmos-ai` | Verteilte Agenten-Sperren & Dateikoordination | Agenten-Parallelität |
+| **[ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp)** | `ellmos-ai` | Lokaler 47-Tool MCP-Server für Dateioperationen | Agenten-Werkzeuge |
+| **[lock-master](https://github.com/open201miles/lock-master)** | `ellmos-ai` | Verteilte Agenten-Sperren & Dateikoordination | Agenten-Parallelität |
 | **[WikiStub-Seed](https://github.com/dev-bricks/WikiStub-Seed)** | `dev-bricks` | Automatisierte Dokumentations- und Stub-Erstellung | Entwickler-Werkzeuge |
 | **[open-bricks](https://github.com/open-bricks)** | `open-bricks` | Dachorganisation für datenschutzkonforme Open-Source-Tools | Open-Source-Dach |
