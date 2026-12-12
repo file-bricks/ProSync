@@ -617,7 +617,7 @@ ProSync is maintained by **file-bricks** under the **open-bricks** open-source i
 | **[UniversalDocsGrabber](https://github.com/doc-bricks/UniversalDocsGrabber)** | `doc-bricks` | Universal document acquisition, OCR, and redacted PWA reader | Document Processing |
 | **[MediaBrain](https://github.com/doc-bricks/MediaBrain)** | `doc-bricks` | Intelligent media cataloging and asset indexing | Media Management |
 | **[CleanMarkdown](https://github.com/doc-bricks/CleanMarkdown)** | `doc-bricks` | Markdown sanitization, link validation, and typography linter | Markdown Hygiene |
-| **[ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp)** | `ellmos-ai` | Local-first 47-tool MCP server for files, search & diagnostics | Agent Tooling |
-| **[lock-master](https://github.com/ellmos-ai/lock-master)** | `ellmos-ai` | Distributed agent file-claim coordination & lock arbitration | Agent Concurrency |
+| **[ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp)** | `ellmos-ai` | Local-first 47-tool MCP server for files, search & diagnostics | Agent Tooling |
+| **[lock-master](https://github.com/open201miles/lock-master)** | `ellmos-ai` | Distributed agent file-claim coordination & lock arbitration | Agent Concurrency |
 | **[WikiStub-Seed](https://github.com/dev-bricks/WikiStub-Seed)** | `dev-bricks` | Automated documentation generator & multilingual stub creator | Developer Tooling |
 | **[open-bricks](https://github.com/open-bricks)** | `open-bricks` | Umbrella organization for privacy-first developer tools | Open-Source Umbrella |
